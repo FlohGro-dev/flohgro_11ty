@@ -1516,5 +1516,9 @@
   "https://flohgro.com/post/2026-12-08-19-47-36/": {
     "mastodon": "117752192168647265",
     "bluesky": "at://did:plc:txnv4g6dzifihqhd5gi7etvv/app.bsky.feed.post/3n46jdizlm52i"
+  },
+  "https://flohgro.com/blog/releasing-on-this-day-2.0-%E2%80%94-a-new-look,-advanced-sharing-and-a-better-streak/": {
+    "mastodon": "117762009133983171",
+    "bluesky": "at://did:plc:txnv4g6dzifihqhd5gi7etvv/app.bsky.feed.post/3n4cutsctql2z"
   }
 }
