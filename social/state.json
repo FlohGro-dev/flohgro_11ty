@@ -1520,5 +1520,9 @@
   "https://flohgro.com/blog/releasing-on-this-day-2.0-%E2%80%94-a-new-look,-advanced-sharing-and-a-better-streak/": {
     "mastodon": "117762009133983171",
     "bluesky": "at://did:plc:txnv4g6dzifihqhd5gi7etvv/app.bsky.feed.post/3n4cutsctql2z"
+  },
+  "https://flohgro.com/post/2026-12-22-22-07-30/": {
+    "mastodon": "117832015272616151",
+    "bluesky": "at://did:plc:txnv4g6dzifihqhd5gi7etvv/app.bsky.feed.post/3n5bxottzxc27"
   }
 }
